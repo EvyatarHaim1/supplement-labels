@@ -31,7 +31,7 @@ Every number above is computed from `supplement-panels.csv` and `supplement-labe
 
 | File | What it holds |
 |---|---|
-| `supplement-labels.csv` | One row per product or bar flavor (300 rows), UTF-8, comma separated |
+| `supplement-labels.csv` | One row per product or bar flavor (314 rows), UTF-8, comma separated |
 | `supplement-panels.csv` | The full label panel of 112 supplements in long format: one row per product and label line (1,004 rows), with the variant read, the source page and the date |
 
 ## Columns
@@ -48,7 +48,7 @@ Every number above is computed from `supplement-panels.csv` and `supplement-labe
 | `label_facts` | The headline facts as printed, separated by a vertical bar (for example `Creatine: 5 g \| Form: Monohydrate`) |
 | `certifications` | Third-party marks printed on the pack (NSF Certified for Sport, USP, USDA Organic), empty when none |
 | `url` | The product's page with its full label |
-| `source` | Where the numbers come from |
+| `source` | Where the numbers come from; for bar rows, the Open Food Facts product page and ODbL 1.0 |
 
 ## Columns of `supplement-panels.csv`
 
@@ -65,7 +65,7 @@ Every number above is computed from `supplement-panels.csv` and `supplement-labe
 
 ## How the numbers are collected
 
-Every number is read off the label of the product as sold in the United States, from the brand's own page, the NIH Dietary Supplement Label Database (DSLD) or Open Food Facts. HealthWorld does not run a lab and does not test products; this dataset says what the label prints, nothing more. Formulas and flavors change, so check the pack you buy.
+Every number is read off the label of the product as sold in the United States, from the brand's own page, the NIH Dietary Supplement Label Database (DSLD) or Open Food Facts (protein bars, ODbL). HealthWorld does not run a lab and does not test products; this dataset says what the label prints, nothing more. Formulas and flavors change, so check the pack you buy.
 
 The method is described at [healthworldlabels.com/how-we-pick](https://www.healthworldlabels.com/how-we-pick).
 
@@ -75,11 +75,15 @@ HealthWorld (2026). *Supplement label dataset* [Data set]. Zenodo. https://doi.o
 
 ## Updates
 
-The file is refreshed from the live table when products are added or a label changes. This version: November 25, 2026 (201 supplements, 99 bar flavors, 112 full panels).
+The file is refreshed from the live table when products are added or a label changes. This version: November 29, 2026 (215 supplements, 99 bar flavors, 112 full panels); bar rows now name their Open Food Facts source under the ODbL.
 
 ## Licence
 
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Use it, change it and share it, with credit to "HealthWorld, healthworldlabels.com".
+The supplement rows (`type` = `product`) and `supplement-panels.csv`: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Use them, change them and share them, with credit to "HealthWorld, healthworldlabels.com".
+
+### Protein bar rows: Open Food Facts, ODbL
+
+The protein and calories of the protein bar rows (`type` = `bar`) come from [Open Food Facts](https://world.openfoodfacts.org), a free, open database of food products. Each bar row names its Open Food Facts product page in the `source` column. Open Food Facts data is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), and these rows are shared under the same licence: if you use or adapt them, credit Open Food Facts and keep the derived data under the ODbL. Product photos on healthworldlabels.com that come from Open Food Facts are CC BY-SA and credited on the site's credits page.
 
 ## Corrections
 
