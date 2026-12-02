@@ -27,6 +27,23 @@ We read the labels of 112 popular supplements line by line (November 23–25, 20
 
 Every number above is computed from `supplement-panels.csv` and `supplement-labels.csv`; the live version (it moves when a label changes) is at [healthworldlabels.com/data/supplement-labels](https://www.healthworldlabels.com/data/supplement-labels). These are label facts as printed, not lab tests, and not medical advice.
 
+## Guides built from this data
+
+Each finding above has a page on the site that compares the products on that line of the label, with the label facts dated and the stores linked:
+
+| Label line | Guide |
+|---|---|
+| Protein per scoop, sweeteners | [Best whey protein isolate](https://www.healthworldlabels.com/best/best-whey-protein-isolate) · [Protein powder without artificial sweeteners](https://www.healthworldlabels.com/best/best-protein-powder-without-artificial-sweeteners) · [Protein powder deals this month](https://www.healthworldlabels.com/deals/black-friday/protein-powder) |
+| Creatine per serving | [Best creatine monohydrate](https://www.healthworldlabels.com/best/best-creatine-monohydrate) · [Creatine deals this month](https://www.healthworldlabels.com/deals/black-friday/creatine) |
+| Elemental magnesium | [Magnesium glycinate: elemental mg per capsule](https://www.healthworldlabels.com/best/magnesium-glycinate-elemental-mg-per-capsule) · [Best magnesium glycinate](https://www.healthworldlabels.com/best/best-magnesium-glycinate) |
+| Vitamin D dose | [Best vitamin D on Amazon](https://www.healthworldlabels.com/best/best-vitamin-d-on-amazon) |
+| EPA + DHA | [Fish oil: EPA + DHA per serving](https://www.healthworldlabels.com/best/fish-oil-epa-dha-per-serving) · [Best fish oil supplement](https://www.healthworldlabels.com/best/best-fish-oil-supplement) |
+| Sodium in electrolyte mixes | [Best electrolyte powder on Amazon](https://www.healthworldlabels.com/best/best-electrolyte-powder-on-amazon) |
+| Caffeine per scoop | [Best pre-workout on Amazon](https://www.healthworldlabels.com/best/best-pre-workout-on-amazon) |
+| CFU and strains | [Best probiotics on Amazon](https://www.healthworldlabels.com/best/best-probiotics-on-amazon) |
+| Collagen per serving | [Best collagen on Amazon](https://www.healthworldlabels.com/best/best-collagen-on-amazon) |
+| Protein per 100 calories in bars | [Protein bars by brand](https://www.healthworldlabels.com/bars) |
+
 ## Files
 
 | File | What it holds |
