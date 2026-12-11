@@ -1,7 +1,7 @@
 {
-  "title": "Supplement label dataset: label facts of 201 supplements, 99 protein bar flavors and 112 full label panels",
+  "title": "Supplement label dataset: label facts of 466 supplements, 99 protein bar flavors and 404 full label panels",
   "upload_type": "dataset",
-  "description": "<p>Label facts read off the Supplement Facts and Nutrition Facts panels of best-selling US supplements and protein bars: protein and calories per serving, protein per 100 kcal, the doses printed for creatine, magnesium, vitamin D, omega-3 and others, and the third-party certifications printed on the pack.</p><p>Version 2026.11.25 adds the full Supplement Facts / Nutrition Facts panels of 112 products (supplement-panels.csv), each with its source page and read date.</p><p>Sources: the brand's own product page, the NIH Dietary Supplement Label Database (DSLD) or Open Food Facts. No lab testing: the dataset records what the label prints. The live table with each product's full label is at <a href=\"https://www.healthworldlabels.com/data/supplement-labels\">healthworldlabels.com/data/supplement-labels</a>.</p>",
+  "description": "<p>Label facts read off the Supplement Facts and Nutrition Facts panels of best-selling US supplements and protein bars: protein and calories per serving, protein per 100 kcal, the doses printed for creatine, magnesium, vitamin D, omega-3 and others, and the third-party certifications printed on the pack.</p><p>Version 2026.12.11 holds 565 rows (466 supplements, 99 protein bar flavors) and the full Supplement Facts / Nutrition Facts panels of 404 products (supplement-panels.csv, 3,348 label lines), each with its source page and read date: 298 read in the NIH Dietary Supplement Label Database, 102 on the brand's own page, 4 on Open Food Facts. The bar rows and those 4 panels are shared under the ODbL 1.0, the rest under CC BY 4.0.</p><p>Sources: the brand's own product page, the NIH Dietary Supplement Label Database (DSLD) or Open Food Facts. No lab testing: the dataset records what the label prints. The live table with each product's full label is at <a href=\"https://www.healthworldlabels.com/data/supplement-labels\">healthworldlabels.com/data/supplement-labels</a>.</p>",
   "creators": [
     {
       "name": "HealthWorld"
@@ -25,5 +25,6 @@
       "relation": "isSupplementTo",
       "resource_type": "dataset"
     }
-  ]
+  ],
+  "version": "2026.12.11"
 }
