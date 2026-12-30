@@ -1,7 +1,7 @@
 {
-  "title": "Supplement label dataset: label facts of 599 supplements, 99 protein bar flavors and 551 full label panels",
+  "title": "Supplement label dataset: label facts of 770 supplements, 99 protein bar flavors and 729 full label panels",
   "upload_type": "dataset",
-  "description": "<p>Label facts as printed on the Supplement Facts and Nutrition Facts panels of best-selling supplements and protein bars: protein and calories per serving, protein per 100 kcal, the doses printed for creatine, magnesium, vitamin D, omega-3 and others, and the third-party certifications printed on the pack.</p><p>Version 2026.12.19 holds 698 rows (599 supplements, 99 protein bar flavors) and the full Supplement Facts / Nutrition Facts panels of 551 products (supplement-panels.csv, 4,916 label lines), each with its source page and read date: 347 read in the NIH Dietary Supplement Label Database, 197 on the brand's own page, 7 on Open Food Facts. The bar rows and those 7 panels are shared under the ODbL 1.0, the rest under CC BY 4.0.</p><p>The labels were read with the help of AI tools; each panel line names its source so it can be checked. Protein and calories of the bars come from Open Food Facts and include European wrappers: 39 of the 99 have no full US or Canada barcode. Earlier versions described the data as copied by hand and as sold in the United States; that was not accurate. No lab testing: the dataset records what the label prints. The live table with each product's label is at <a href=\"https://www.healthworldlabels.com/data/supplement-labels\">healthworldlabels.com/data/supplement-labels</a>.</p>",
+  "description": "<p>Label facts as printed on the Supplement Facts and Nutrition Facts panels of best-selling supplements and protein bars: protein and calories per serving, protein per 100 kcal, the doses printed for creatine, magnesium, vitamin D, omega-3 and others, and the third-party certifications printed on the pack.</p><p>Version 2026.12.30 holds 869 rows (770 supplements, 99 protein bar flavors) and the full Supplement Facts / Nutrition Facts panels of 729 products (supplement-panels.csv, 7,349 label lines), each with its source page and read date: 337 read in the NIH Dietary Supplement Label Database, 384 on the brand's own page, 8 on Open Food Facts. The bar rows and those 8 panels are shared under the ODbL 1.0, the rest under CC BY 4.0.</p><p>The labels were read with the help of AI tools; each panel line names its source so it can be checked. Protein and calories of the bars come from Open Food Facts and include European wrappers: 39 of the 99 have no full US or Canada barcode. Earlier versions described the data as copied by hand and as sold in the United States; that was not accurate. Version 2026.12.19 joined a printed range (20–21 g) into one number (2021) in the protein or calorie cells of eight rows; corrected in this version. No lab testing: the dataset records what the label prints. The live table with each product's label is at <a href=\"https://www.healthworldlabels.com/data/supplement-labels\">healthworldlabels.com/data/supplement-labels</a>.</p>",
   "creators": [
     {
       "name": "HealthWorld"
@@ -26,5 +26,5 @@
       "resource_type": "dataset"
     }
   ],
-  "version": "2026.12.19"
+  "version": "2026.12.30"
 }
